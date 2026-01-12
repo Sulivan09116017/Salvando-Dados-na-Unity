@@ -1,0 +1,9 @@
+{
+    "vida": 10,
+    "posicao": [
+        0,
+        0,
+        0
+    ],
+    "nome": "Jogador1"
+}
